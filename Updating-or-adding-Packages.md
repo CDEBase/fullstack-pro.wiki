@@ -3,7 +3,7 @@
 1. First, you need to delete root's `package-lock.json`
 2. Search for the package and add to the search box with replace value so the package is get updated in all the packages.json files if it used 
 3. Run `npm install -f` from the root.
-4. Make sure none of the packages are installed local to the `packages` or `servers`. Look for `npm_modules` under the `servers\frontend-server` etc... to make sure no local `node_modules` are created.
+4. Make sure none of the node_modules are installed under subdirectories of `packages` or `servers`. Look for `npm_modules` under the `servers\frontend-server` etc... to make sure no local `node_modules` are created.
 
 
 # Adding packages

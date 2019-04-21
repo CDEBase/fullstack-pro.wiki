@@ -1,6 +1,6 @@
 
 
-Marble with explaination
+Marble with explanation
 http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-concatMap
 
 Youtube tutorials

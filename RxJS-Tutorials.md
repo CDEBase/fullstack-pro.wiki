@@ -5,6 +5,7 @@ http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method
 
 Test cases
 ---
+https://github.com/ReactiveX/rxjs/blob/master/spec/schedulers/TestScheduler-spec.ts
 
 Youtube tutorials
 --

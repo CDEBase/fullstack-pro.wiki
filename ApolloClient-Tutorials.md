@@ -20,6 +20,7 @@ Following tutorials go over
 6. Use client cache values as variables
 7. Write fragment
 8. Typescript
+
 https://www.youtube.com/watch?v=CnhHeSAAbRM&feature=youtu.be
 
 

@@ -9,3 +9,8 @@ In most cases you just need
 https://www.apollographql.com/docs/link/links/state#write-data
 
 
+Very useful tutorial
+---
+https://www.youtube.com/watch?v=CnhHeSAAbRM&feature=youtu.be
+
+

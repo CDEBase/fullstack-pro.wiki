@@ -1,0 +1,53 @@
+
+You can directly access cache using methods like
+* `writeData`
+* `writeQuery and readQuery`
+* `writeFragment and readFragment`
+
+But if you want to access the cache through `resolvers` and `client schema`. You need to call regular methods such as 
+`client.mutate`, `client.query`, `client.subscription`
+
+
+Cache
+----
+Initially cache would be null for any object to query. For that reason you define `defaults` to populate the cache. If you need to update the cache, make sure to pull all the data (expected defaults already populated the cache). 
+
+
+
+For example, to update the Cart item, pull the current result and update it.
+
+```
+import { GET_CART_ITEMS } from './pages/cart';
+
+const GET_CART_ITEMS = gql`
+  query GetCartItems {
+    cartItems @client
+  }
+`;
+
+
+export const resolvers = {
+  Launch: {
+    updateCart: (launch, _, { cache }) => {
+      const { cartItems } = cache.readQuery({ query: GET_CART_ITEMS });
+       const cartData = cartItems.get(lauch.id)
+        const updateCartData = { ...cartData, ...launch};
+        cache.writeQuery({query: WRITE_CART_ITEMS}, variables: { id: launch.id}, data: {  cartData });
+      return ctrue;
+    },
+  },
+};
+```
+
+Notice, if you write query like below it would fail when there is no data in the cache. So watch for it and don't have return fields.
+
+Wrong query:
+```
+const GET_CART_ITEMS = gql`
+  query GetCartItems {
+    cartItems(id: Int) @client {
+       data
+     }
+  }
+```
+

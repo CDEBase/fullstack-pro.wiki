@@ -43,7 +43,7 @@ Notice, if you write query like below it would fail when there is no data in the
 
 Wrong query:
 ```
-const GET_CART_ITEMS = gql`
+const GET_CART_ITEMS_RESULT = gql`
   query GetCartItems {
     cartItems(id: Int) @client {
        __typename
@@ -57,3 +57,11 @@ Error:
 
 `cache might not be available  Invariant Violation: Can't find field __typename on object undefined.`
 
+Or used within the try catch block
+
+try {
+ const { cartItems } = cache.readQuery({ query: GET_CART_ITEMS });
+} catch( err) {
+  // cache doesn't exist
+  // write to cache using `cache.writeQuery`
+}

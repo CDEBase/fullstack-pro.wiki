@@ -31,7 +31,7 @@ export const resolvers = {
     updateCart: (launch, _, { cache }) => {
       const { cartItems } = cache.readQuery({ query: GET_CART_ITEMS });
        const cartData = cartItems.get(lauch.id)
-        const updateCartData = { ...cartData, ...launch};
+        const updateCartData = { ...cartData, ...launch}; // don't mutate
         cache.writeQuery({query: WRITE_CART_ITEMS}, variables: { id: launch.id}, data: {  cartData });
       return ctrue;
     },

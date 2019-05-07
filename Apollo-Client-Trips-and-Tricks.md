@@ -46,8 +46,14 @@ Wrong query:
 const GET_CART_ITEMS = gql`
   query GetCartItems {
     cartItems(id: Int) @client {
+       __typename
        data
      }
   }
 ```
+
+Error:
+
+
+`cache might not be available  Invariant Violation: Can't find field __typename on object undefined.`
 

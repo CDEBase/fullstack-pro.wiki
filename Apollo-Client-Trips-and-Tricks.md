@@ -59,9 +59,11 @@ Error:
 
 Or used within the try catch block
 
+```
 try {
  const { cartItems } = cache.readQuery({ query: GET_CART_ITEMS });
 } catch( err) {
   // cache doesn't exist
   // write to cache using `cache.writeQuery`
 }
+```

@@ -10,7 +10,7 @@ But if you want to access the cache through `resolvers` and `client schema`. You
 
 Cache
 ----
-Initially cache would be null for any object to query. For that reason you define `defaults` to populate the cache. If you need to update the cache, make sure to pull all the data (expected defaults already populated the cache). 
+Initially cache would be null for any object to query. For that reason you define `defaults` to populate the cache. If you need to update the cache, make sure to pull all the data without any result fields. (expected defaults already populated the cache). 
 
 
 

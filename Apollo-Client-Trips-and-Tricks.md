@@ -67,3 +67,12 @@ try {
   // write to cache using `cache.writeQuery`
 }
 ```
+
+Apollo Dev tools
+---
+Chrome Extension https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm
+It is very useful to check the graphql server and client results.
+
+Unfortunately, it is not hot loadable. Anytime you make changes that affect the `gql`, `resolvers,` or `schema` you need to close the inspect and reopen to get the latest code applied to the apollo's dev tools.
+
+https://github.com/apollographql/apollo-client-devtools#reloading-the-chrome-extension

@@ -68,6 +68,42 @@ try {
 }
 ```
 
+
+Typenames
+---
+For any **object fields** used only on the client side need to define `__typenames` otherwise warnings are thrown.
+Sometimes if you want to store them as JSON objects, you can miss the selectors of an Object field so the Apollo will stringy the object. 
+
+For example instead of
+
+```
+gql`
+fragment changes on Shop {
+    resource
+    changed @client {
+        changes {
+            range {
+               x: Int
+               y: Int
+        }
+     }
+   }
+}`
+```
+You can write as 
+
+```
+gql`
+fragment changes on Shop {
+    resource
+    changed @client {
+        changes {
+            range 
+       }
+  }
+}`
+```
+
 Apollo Dev tools
 ---
 Chrome Extension https://chrome.google.com/webstore/detail/apollo-client-developer-t/jdkknkkbebbapilgoeccciglkfbmbnfm

@@ -5,7 +5,7 @@ You can directly access cache using methods like
 * `writeFragment and readFragment`
 
 But if you want to access the cache through `resolvers` and `client schema`. You need to call regular methods such as 
-`client.mutate`, `client.query`, `client.subscription`
+`client.mutate`, `client.query`, `client.subscription` and queries or mutation should have `@client` directive.
 
 
 Cache

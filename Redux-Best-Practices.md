@@ -1,6 +1,6 @@
 
 
-## Reduce Computation and rendering of component multiple times
+## Reduce Computation and rendering of component multiple times unnecessary
 
 * Eliminate unnecessary recomputations by returning a new object from the state update function only when a deep equality check has found that the list of todos has actually changed: 
 

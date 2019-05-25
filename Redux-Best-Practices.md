@@ -1,3 +1,29 @@
+## Types
+Always good practices to set types.
+
+```
+
+export namespace ISampleComponent {
+  export interface OwnProps {
+    sampleId: number;
+  }
+  export interface ApiProps {
+    removeSample?: (args: any) => any;
+  }
+  export interface StateProps {
+    openSample: IContent[];
+  }
+  // redux dispatch props
+  export interface DispatchProps {
+    close: typeof removeSampleAction;
+    keepOpen: typeof keepSampleAction;
+    deselectFile: typeof deselectFileAction;
+  }
+
+  export type Props = OwnProps & StateProps & ApiProps & DispatchProps;
+}
+
+```
 
 
 ## Reduce Computation and rendering of component multiple times unnecessary

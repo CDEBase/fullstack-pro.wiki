@@ -4,8 +4,9 @@
 * #### `moduleNameMapper` helps to map modules if a package in the test case referring to the same module. 
 For example, if we have
 
-packageB/sample.test.ts
 ```
+// packageB/sample.test.ts
+
 import { something } from 'packageA';
 
 ```

@@ -10,7 +10,7 @@ For example, if we have
 import { something } from 'packageA';
 
 ```
-If packageA has a packageB dependency, then jest will invoke `packageB/lib/index.js`. If we need to map `packageB/src/index.ts` we can do using `moduleNameMapper`.
+If `packageA` has a `packageB` dependency, then jest will invoke `packageB/lib/index.js`. If we need to map `packageB/src/index.ts` we can do using `moduleNameMapper`.
 
 ```
     moduleNameMapper: {

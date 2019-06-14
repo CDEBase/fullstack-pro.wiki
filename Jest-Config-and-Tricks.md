@@ -14,7 +14,6 @@ If `packageA` has a `packageB` dependency, then jest will invoke `packageB/lib/i
 
 ```
     moduleNameMapper: {
-        '^__mocks__/(.*)$': '<rootDir>/../../__mocks__/$1',
         '@sample-stack/server-core': '<rootDir>/packages/sample-server-core/src/index.ts'
     },
 ```

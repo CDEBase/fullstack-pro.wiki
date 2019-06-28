@@ -1,5 +1,5 @@
 
-1. Update the Graphql Schema based. 
+1. Update the Graphql Schema first with required methods. 
 
 2. Generate Graphql Types by run `npm run genreateGraphql`
 

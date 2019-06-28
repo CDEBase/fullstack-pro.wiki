@@ -5,4 +5,4 @@
 
 3. Write `resolvers` for the `Mutations | Query | Subscription` that are defined in the graphql schema.
 
-https://youtu.be/1UpnCQRl5AQ
+https://youtu.be/F1UZdcpjx3w

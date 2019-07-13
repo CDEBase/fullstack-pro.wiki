@@ -1,0 +1,8 @@
+
+
+
+* Don't write expensive code that would take full state
+
+If you ever need to take a full state either from `redux` or `apollo-client` and further computed with the component would result in bad performance. a) If the `state` has nested objects which results the props to more prone to changes causing unwanted Component rendering b) this code won't be reusable. 
+
+So in that case, use [selectors](https://github.com/reduxjs/reselect) and inject them into props so it resolves the above-mentioned issues.

@@ -1,7 +1,7 @@
 
 
 
-* Don't write expensive code that would take full state
+* Don't write expensive code with `react` components that would take full state
 
 If you ever need to take a full state either from `redux` or `apollo-client` and further computed within the component would result in bad performance. 
 a) If the `state` has nested objects which cause the props to more prone to changes causing unwanted Component rendering.

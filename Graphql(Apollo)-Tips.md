@@ -1,1 +1,0 @@
-All Recommendations and Tips related to Apollo Client & Server

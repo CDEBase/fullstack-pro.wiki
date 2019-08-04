@@ -113,3 +113,36 @@ Unfortunately, it is not hot loadable. Anytime you make changes that affect the 
 But for me closing the browser tab and reopen the page with inspect works only.
 
 https://github.com/apollographql/apollo-client-devtools#reloading-the-chrome-extension
+
+
+
+Nested Fields
+---
+https://github.com/graphql/graphql-spec/issues/91#issuecomment-206743676
+Typically you also never really want to require something of infinite depth anyhow, so it's good to put a bound on these things.
+A pattern I often see using fragments:
+
+```
+{
+  messages {
+    ...CommentsRecursive
+  }
+}
+
+fragment CommentsRecursive on Message {
+  comments {
+    ...CommentFields
+    comments {
+      ...CommentFields
+      comments {
+        ...CommentFields
+      }
+    }
+  }
+}
+
+fragment CommentFields on Comment {
+  id
+  content
+}
+```

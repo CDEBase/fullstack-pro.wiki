@@ -1,5 +1,5 @@
 
-If using VSCODE, save following `user settings`.
+If using VSCODE, save following in `user settings`.
 
 ```
 {

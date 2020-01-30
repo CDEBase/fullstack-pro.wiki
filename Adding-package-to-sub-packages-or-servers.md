@@ -8,6 +8,6 @@ Run
 2. If above one didn't work then install from the root without save option
 
 ```
-npm i apollo-server --no-save
+npm i apollo-server@<version> --no-save
 ```
  

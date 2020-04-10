@@ -19,7 +19,7 @@ Example
 ```
 $ lerna add --scope=sample-stack-frontend-server apollo-link@^1.2.13
 
--- you can do with regex --
+-- you can regex shortcut like below instead of giving full package name of module --
 $ lerna add --scope=*frontend-server apollo-link@^1.2.13
 ```
 You will see the package added to that module by checking its [package.json](https://github.com/cdmbase/fullstack-pro/blob/master/servers/frontend-server/package.json)

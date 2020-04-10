@@ -15,3 +15,12 @@ $ lerna add --scope=<module> <package>[@version] [--dev] [--exact] [--peer]
 
 ```
 
+Example
+```
+$ lerna add --scope=sample-stack-frontend-server apollo-link@^1.2.13
+
+-- you can do with regex --
+$ lerna add --scope*-frontend-server apollo-link@^1.2.13
+
+
+```

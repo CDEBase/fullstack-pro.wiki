@@ -7,7 +7,11 @@
 
 
 # Adding packages
-If the package is not generic for the whole project then add it to the package.json of the package folder where it will be used. 
+If the package is not generic for the whole project then add it to the package.json of the package folder where it will be used. Two ways to do it. 
+
+i. Go to the `package.json` file under the module where you want to add the package and edit the file to add the package. After the package is added, run `npm install` or `npm install -f` from the root (not from the module location).
+
+ii. Use the following `lerna` command to add the package. 
 
 You can use the following command. 
 ```

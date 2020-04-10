@@ -8,3 +8,10 @@
 
 # Adding packages
 If the package is not generic for the whole project then add it to the package.json of the package folder where it will be used. 
+
+You can use the following command. 
+```
+$ lerna add --scope=<module> <package>[@version] [--dev] [--exact] [--peer]
+
+```
+

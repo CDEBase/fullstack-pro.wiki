@@ -17,5 +17,3 @@ RxJS Epic Marble test
 
 https://gist.github.com/evertbouw/94d4a9fdce93b34c31614a673acab73f
 
-### Youtube tutorials
-https://www.youtube.com/watch?v=V9o7kv5GWKk&list=PLFovr-fmXz9mPdcqWL_Rjrd8PyB15WFip&index=13

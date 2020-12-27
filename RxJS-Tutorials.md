@@ -11,7 +11,7 @@ Pay attention, when the `pipe` returns `observables` instead of `values`. In tha
             .pipe(
                 ofType('ACTION_TYPE'),
                 map(action =>
-                    serviceAction(action) // returns an observable
+                    serviceAction(action) // For example, if it returns a stream observables
                 ),
                 tap(x => console.log(x)), // it will be a stream of observable
                 concatAll(), // flattens the observable with higher order observable.  Otherwise it would return `observable` from the previous operator.
@@ -27,7 +27,7 @@ This can be shorten using higher-order mapping operators.  Such as `concatMap, s
             .pipe(
                 ofType('ACTION_TYPE'),
                 concatMap(action =>               // does the same thing but it shorten the code.
-                    serviceAction(action) // returns an observable
+                    serviceAction(action) // returns stream of observable
                 ),
                 tap(x => console.log(x)),
             );

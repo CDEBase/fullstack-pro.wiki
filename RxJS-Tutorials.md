@@ -4,7 +4,7 @@
 https://www.youtube.com/playlist?list=PLj2oFNVaxfJ8nRFUA2CLyt8TymA0_vQux
 
 
-Pay attention, when the `pipe` returns `observables` instead of `values`. In that case, we an flatten it using operator like below.
+Pay attention, when the `pipe` returns `observables` instead of `values`. In that case, we can flatten it using operator like below.
 
 ```
         action$

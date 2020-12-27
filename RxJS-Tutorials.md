@@ -11,7 +11,7 @@ Pay attention, when the `pipe` returns `observables` instead of `values`. In tha
             .pipe(
                 ofType('ACTION_TYPE'),
                 map(action =>
-                    serviceAction(action) // For example, if it returns a stream observables
+                    serviceAction(action) // For example, if it returns a stream of observables
                 ),
                 tap(x => console.log(x)), // it will be a stream of observable
                 concatAll(), // flattens the observable with higher order observable.  Otherwise it would return `observable` from the previous operator.

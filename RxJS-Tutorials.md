@@ -3,6 +3,37 @@
 
 https://www.youtube.com/playlist?list=PLj2oFNVaxfJ8nRFUA2CLyt8TymA0_vQux
 
+
+Pay attention, when the `pipe` returns `observables` instead of `values`. In that case, we an flatten it using operator like below.
+
+```
+        action$
+            .pipe(
+                ofType('ACTION_TYPE'),
+                map(action =>
+                    // returns an observable
+                ),
+                concatAll(), // flattens the observable with higher order.  Otherwise it would return `observable` from the previous operator.
+                tap(x => console.log(x)),
+            );
+
+```
+
+This can be shorten using higher-order mapping operators.  Such as `concatMap, switchMap, mergeMap, exhaustMap`
+
+```
+        action$
+            .pipe(
+                ofType('ACTION_TYPE'),
+                concatMap(action =>                                  // does the same thing but it is shortcut.
+                    // returns an observable
+                ),
+                tap(x => console.log(x)),
+            );
+
+```
+
+
 ## Marble with explanation
 http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html#instance-method-concatMap
 

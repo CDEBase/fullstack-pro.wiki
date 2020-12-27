@@ -25,7 +25,7 @@ This can be shorten using higher-order mapping operators.  Such as `concatMap, s
         action$
             .pipe(
                 ofType('ACTION_TYPE'),
-                concatMap(action =>                                  // does the same thing but it is shortcut.
+                concatMap(action =>               // does the same thing but it shorten the code.
                     // returns an observable
                 ),
                 tap(x => console.log(x)),

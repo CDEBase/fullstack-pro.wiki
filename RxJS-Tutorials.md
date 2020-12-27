@@ -13,8 +13,9 @@ Pay attention, when the `pipe` returns `observables` instead of `values`. In tha
                 map(action =>
                     serviceAction(action) // returns an observable
                 ),
+                tap(x => console.log(x)), // it will be a stream of observable
                 concatAll(), // flattens the observable with higher order observable.  Otherwise it would return `observable` from the previous operator.
-                tap(x => console.log(x)),
+                tap(x => console.log(x)), // it will be stream of value
             );
 
 ```

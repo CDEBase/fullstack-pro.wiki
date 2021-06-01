@@ -2,6 +2,7 @@
 
 1. Write Graphql Service
 
+```
 // services.graqphl
 
 """
@@ -38,6 +39,6 @@ export const resolver = (options) => ({
 
 })
 
-
+```
 
 /// service file

@@ -8,3 +8,7 @@ If using VSCODE, save following in `user settings`.
     "javascript.implicitProjectConfig.experimentalDecorators": true
 }
 ```
+
+If typescript intellisense fails, check the following workaround.
+
+https://github.com/Microsoft/vscode/issues/1342

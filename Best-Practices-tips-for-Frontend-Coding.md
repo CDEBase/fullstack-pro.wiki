@@ -1,5 +1,5 @@
 
-
+* Don't asynchronous code (avoid promises, await) directly in the UI. Instead, use libraries such as [React Query](https://react-query.tanstack.com/overview) to better manage the asynchronous code. 
 
 * Don't write expensive code with `react` components that would take full state
 

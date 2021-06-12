@@ -1,7 +1,7 @@
 
 * **Synchronous Code only:** Don't write any asynchronous code (avoid promises, await) directly in the UI. Use libraries such as [React Query](https://react-query.tanstack.com/overview) to better manage the asynchronous code. 
 
-* Don't write expensive code with `react` components that would take full state
+* **No Expansive code:** Don't write expensive code with `react` components that would take full state
     
     If you ever need to take a full state either from `redux` or `apollo-client` and further computed within the component would result in bad 
     performance. 

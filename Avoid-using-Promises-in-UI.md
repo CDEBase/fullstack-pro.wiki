@@ -51,7 +51,20 @@ OrganizationsList.defaultProps = {
 
 Right Way
 ---
-````
+
+```
+import * as React from 'react';
+import {
+    IOrganizationListSlotProps,
+} from '@adminide-stack/react-shared-components';
+import {
+    useGetUserOrganizationsListLazyQuery,
+} from '@adminide-stack/account-api-client';
+import { useChangeOrganizationMutation } from '@adminide-stack/platform-browser/lib/ant-module';
+import { IOrganization } from '@adminide-stack/core';
+
+const { useLayoutEffect } = React;
+
 export interface IOrganizationListProps extends IOrganizationListSlotProps {
     active: boolean;
 }
@@ -86,6 +99,9 @@ export const OrganizationsList = (props: IOrganizationListProps): React.ReactEle
     return render({ organizations: data?.getUserOrganizations as IOrganization[], changeOrg, loading });
 };
 
+OrganizationsList.defaultProps = {
+    active: false,
+};
 ```
 
 

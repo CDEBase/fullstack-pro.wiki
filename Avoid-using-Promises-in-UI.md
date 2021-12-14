@@ -88,4 +88,8 @@ export const OrganizationsList = (props: IOrganizationListProps): React.ReactEle
 
 ```
 
-If have non apollo client that requires promises then use packages like `react-hook`.
+
+
+
+
+Incase if have nonapollo client that requires promises then use packages like `react-hook`.
